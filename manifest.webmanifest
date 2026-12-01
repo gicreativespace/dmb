@@ -1,0 +1,9 @@
+{
+  "name": "Digital Mana Badi",
+  "short_name": "Mana Badi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eff8ed",
+  "theme_color": "#eff8ed",
+  "icons": [{"src":"./assets/icons/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

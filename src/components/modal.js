@@ -1,0 +1,1 @@
+export function modalView(title,body,actions=""){return `<div class="modal-backdrop" data-action="close-modal"><section class="modal" role="dialog" aria-modal="true"><button class="modal-x" data-action="close-modal" aria-label="Close">×</button><h2>${title}</h2><div class="modal-body">${body}</div>${actions}</section></div>`;}
