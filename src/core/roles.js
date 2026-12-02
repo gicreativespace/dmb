@@ -1,8 +1,8 @@
 export const roles = [
-  { id:"head-master", key:"headMaster", group:"operations", icon:"🏫" },
-  { id:"teacher", key:"teacher", group:"operations", icon:"📚" },
-  { id:"parent", key:"parent", group:"community", icon:"👨‍👩‍👧" },
-  { id:"alumni-sponsor", key:"alumniSponsor", group:"community", icon:"🤝" }
+  { id:"head-master", key:"headMaster", group:"operations", icon:"🏫", image:"./assets/school/roles/role-head-master.webp" },
+  { id:"teacher", key:"teacher", group:"operations", icon:"📚", image:"./assets/school/roles/role-teachers.webp" },
+  { id:"parent", key:"parent", group:"community", icon:"👨‍👩‍👧", image:"./assets/school/roles/role-parent.webp" },
+  { id:"alumni-sponsor", key:"alumniSponsor", group:"community", icon:"🤝", image:"./assets/school/roles/role-alumni-sponsors.webp" }
 ];
 export const roleFunctions = {
   "head-master": [
