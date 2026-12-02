@@ -1,0 +1,39 @@
+/* Shared locked app chrome and compact GI Education drawer */
+#app{min-height:100dvh}
+.app-shell{min-height:100dvh;display:flex;flex-direction:column}
+.topbar{position:sticky;top:0;flex:0 0 auto;z-index:10}
+.main{flex:1 0 auto;width:100%;min-height:0;padding-top:18px;padding-bottom:18px}
+.learning-dock{width:min(1000px,calc(100% - 28px));margin:10px auto 0;flex:0 0 auto;background:#fff;border:1px solid #e2ecdf;border-radius:18px;box-shadow:0 5px 18px rgba(52,93,52,.06);overflow:hidden}
+.learning-toggle{width:100%;display:flex;align-items:center;gap:12px;padding:12px 16px;border:0;background:#fff;color:#294630;text-align:left}
+.learning-toggle-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:#eaf5e6;color:#477c4c;font-size:14px;font-weight:900}
+.learning-toggle-copy{display:flex;flex-direction:column;gap:2px;flex:1}
+.learning-toggle-copy b{font-size:14px}
+.learning-toggle-copy small{font-size:11px;color:#738273}
+.learning-chevron{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#f0f7ed;color:#477c4c;font-size:20px;font-weight:600}
+.learning-panel{padding:0 12px 12px}
+.learning-panel .learning-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.learning-panel .learning-item{padding:10px 12px}
+.learning-panel .learning-item span{font-size:19px}
+.learning-panel .learning-item b{font-size:12px}
+.learning-panel .learning-item small{font-size:10px}
+.app-footer{position:sticky;bottom:0;z-index:9;flex:0 0 auto;width:100%;max-width:none;margin:12px 0 0;padding:12px 14px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid #e1ebde;box-shadow:0 -5px 18px rgba(52,93,52,.04)}
+.footer-content{gap:7px}
+.footer-brand b{font-size:13px}
+.footer-brand small{font-size:10px}
+.footer-link{padding:7px 15px;font-size:12px}
+.footer-copy{font-size:10px}
+.popup-whatsapp{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:999px;background:#eaf5e6;border:1px solid #d6e9d0;color:#3c7444;text-decoration:none;font-weight:800}
+@media(max-width:700px){
+ .topbar{height:64px;padding:8px 14px}
+ .brand img{width:38px;height:38px}
+ .brand b{font-size:14px}
+ .brand small{font-size:10px}
+ .main{padding:12px 12px}
+ .learning-dock{width:calc(100% - 24px);margin-top:8px;border-radius:15px}
+ .learning-toggle{padding:9px 12px}
+ .learning-panel{padding:0 8px 8px}
+ .learning-panel .learning-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .learning-panel .learning-item{padding:8px 10px}
+ .app-footer{margin-top:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+ .footer-content{gap:5px}
+}
