@@ -1,6 +1,6 @@
 import "./styles/main.css";
 import { schoolConfig } from "./config/school-config.js";
-import { roles } from "./core/roles.js";
+import { roles, roleFunctions } from "./core/roles.js";
 import { t, getLanguage, setLanguage } from "./core/i18n.js";
 import { getSession, setSession, clearSession } from "./core/session.js";
 import { splashView } from "./components/splash.js";
@@ -39,12 +39,11 @@ function modalMarkup(){
 function go(r){route=r;render();window.scrollTo({top:0,behavior:"smooth"});}
 function openFeature(id){
  const rows=(selectedRole&&({ "head-master":[],teacher:[],parent:[], "alumni-sponsor":[] }[selectedRole.id]))||[];
- const roleList=(awaitlessRoleFunctions[selectedRole?.id]||[]);
+ const roleList = roleFunctions[selectedRole?.id] || [];
  const item=roleList.find(x=>x[0]===id);
  activeFeature={id,name:item?(getLanguage()==="te"?item[1]:item[2]):id};
  go("feature");
 }
-const awaitlessRoleFunctions = (await import("./core/roles.js")).roleFunctions;
 app.addEventListener("click",e=>{
  const b=e.target.closest("button"); if(!b)return;
  const action=b.dataset.action;
