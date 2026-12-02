@@ -158,3 +158,7 @@ body:has(.app-shell[data-route="login"]){height:100dvh;overflow:hidden}
 .app-shell[data-route="welcome"] .footer-copyright{font-size:9px;letter-spacing:.35px}
 @media(max-height:740px){.app-shell[data-route="welcome"] .premium-welcome{max-height:calc(100% - 62px)}}
 @media(max-height:650px){.app-shell[data-route="welcome"] .premium-welcome{max-height:calc(100% - 56px)}}
+
+.app-shell[data-route="splash"] .topbar{display:none}
+.app-shell[data-route="splash"] .main{padding-top:8px}
+.app-shell[data-route="splash"] .app-footer{display:none}
