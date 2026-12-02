@@ -22,7 +22,7 @@ const savedRole=roleById(localStorage.getItem(ROLE_KEY));
 let route=savedRole?"login":"splash", selectedRole=savedRole, activeFeature=null, activeSection="operations", modal="";
 let learningOpen=false;
 let adminHold=null;
-function header(){return `<header class="topbar"><button class="brand" data-action="home"><img src="${schoolConfig.logo}" alt=""><span><b>${schoolConfig.appName}</b><small>${schoolConfig.schoolName}</small></span></button><button class="language-switch" data-action="language">${getLanguage()==="te"?"EN":"తెలుగు"}</button></header>`;}
+function header(){return `<header class="topbar"><button class="brand" data-action="home"><img src="${schoolConfig.logo}" alt=""><span><b>BVR · CVPMR · DNR</b><small>${schoolConfig.appName}</small></span></button><button class="language-switch" data-action="language">${getLanguage()==="te"?"EN":"తెలుగు"}</button></header>`;}
 function roleGroup(group,title){
  const groupRoles=roles.filter(r=>r.group===group);
  return `<section class="role-group"><h2>${t(title)}</h2><div class="role-grid">${groupRoles.map(roleCard).join("")}</div></section>`;
