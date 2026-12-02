@@ -30,7 +30,7 @@ function body(){
 }
 function roleCard(r){return `<button class="role-card" data-role="${r.id}"><span class="role-icon">${r.icon}</span><b>${t(r.key)}</b><span class="card-arrow">↗</span></button>`;}
 function render(){
- app.innerHTML=`${route!=="splash"?header():""}<main class="main">${body()}${route!=="splash"&&route!=="welcome"&&route!=="admin"?learningView():""}</main>${route!=="splash"?footerView():""}<div class="mode-note">${t("demoNote")}</div>${modal?modalMarkup():""}`;
+ app.innerHTML=`${route!=="splash"?header():""}<main class="main">${body()}</main>${route!=="splash"?footerView():""}<div class="mode-note">${t("demoNote")}</div>${modal?modalMarkup():""}`;
 }
 function modalMarkup(){
  if(modal==="gi")return modalView("Godavari Creative Space",`<div class="gi-popup-mark">GI</div><p>Learn · Inspire · Motive</p><p>GI Education — విద్య, స్ఫూర్తి, జ్ఞానం.</p>`);
