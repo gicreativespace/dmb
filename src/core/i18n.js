@@ -18,7 +18,8 @@ const messages = {
   featureSetupNote:"ఈ సదుపాయానికి సంబంధించిన ఫారం, సమాచార భద్రపరచడం తరువాత అనుసంధానించబడతాయి.",
   firebaseAdminNeeded:"ఈ చర్యకు Firebase నిర్వాహక అనుమతి అవసరం.",
   firestoreActivationNeeded:"సేవా అనుమతులను డేటాబేస్‌తో అనుసంధానించాలి.",
-  firebaseLoginNotReady:"నిజమైన ప్రవేశ సదుపాయం ఇంకా అనుసంధానించలేదు. ముందస్తు వీక్షణను ఉపయోగించండి."
+  firebaseLoginNotReady:"నిజమైన ప్రవేశ సదుపాయం ఇంకా అనుసంధానించలేదు. ముందస్తు వీక్షణను ఉపయోగించండి.",
+  splashStart:"ప్రారంభించండి", socialConnect:"మాతో అనుసంధానమవండి"
  },
  en: {
   schoolOperations:"School Operations", schoolCommunity:"School Community",
@@ -39,7 +40,8 @@ const messages = {
   featureSetupNote:"The form and data saving for this feature will be connected later.",
   firebaseAdminNeeded:"Firebase administrator permission is required for this action.",
   firestoreActivationNeeded:"Service permissions must be connected to the database.",
-  firebaseLoginNotReady:"Real sign-in is not connected yet. Please use the preview dashboard."
+  firebaseLoginNotReady:"Real sign-in is not connected yet. Please use the preview dashboard.",
+  splashStart:"Get Started", socialConnect:"CONNECT WITH US"
  }
 };
 let current=localStorage.getItem("mana-badi-language")||"te";
