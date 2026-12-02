@@ -43,7 +43,7 @@ function render(){
 }
 function modalMarkup(){
  if(modal==="gi")return modalView("Godavari Creative Space",`<div class="gi-popup-mark">GI</div><p>Learn · Inspire · Motive</p><p>GI Education — విద్య, స్ఫూర్తి, జ్ఞానం.</p>`);
- if(modal==="contact")return modalView("Contact Us",`<p>Godavari Creative Space</p><p>WhatsApp ద్వారా సంప్రదించండి:</p><p><a class="popup-whatsapp" href="https://wa.me/918985361991" target="_blank" rel="noopener">WhatsApp · 8985361991</a></p>`);
+ if(modal==="contact")return modalView("Contact Us",`<p>Godavari Creative Space</p><p>WhatsApp ద్వారా సంప్రదించండి:</p><a class="popup-whatsapp" href="https://wa.me/918985361991" target="_blank" rel="noopener"><svg class="whatsapp-logo" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a12.7 12.7 0 0 0-10.9 19.2L3.5 29l7-1.8A12.9 12.9 0 1 0 16 3Zm0 23.2a10.4 10.4 0 0 1-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4A10.3 10.3 0 1 1 16 26.2Zm5.7-7.7c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.5 8.5 0 0 1-2.5-1.5 9.3 9.3 0 0 1-1.7-2.1c-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.8 3.8 0 0 0-1.2 2.8 6.6 6.6 0 0 0 1.4 3.5 15 15 0 0 0 5.7 5c.7.3 1.3.5 1.8.7a4.3 4.3 0 0 0 2-.1 3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5Z"/></svg><span><b>WhatsApp</b><small>8985361991</small></span><span class="whatsapp-arrow">↗</span></a>`);
  if(modal==="feature")return modalView(t("newRecord"),`<p>${t("featureSetupNote")}</p>`);
  return "";
 }
