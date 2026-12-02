@@ -176,3 +176,89 @@ button:focus-visible,input:focus-visible{outline:3px solid #a7d5a1;outline-offse
 .footer-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid #dcebd8;background:#fff;color:#477c4c;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;text-decoration:none}
 .footer-copy{font-size:11px;color:#899789;margin:0}
 @media(max-width:700px){.app-footer{padding:22px 12px}.footer-brand b{font-size:13px}}
+
+/* Premium tribute splash, photo-based welcome sections and social ribbon */
+.tribute-splash{width:min(720px,100%);margin:0 auto;padding:clamp(12px,2.5vh,26px) clamp(12px,3vw,24px);background:linear-gradient(145deg,#fbfcf6,#f2f5e8);border:1px solid #e7e6d4;border-radius:26px;box-shadow:0 12px 35px rgba(74,90,52,.08);text-align:center}
+.splash-heading{margin:0 0 clamp(10px,2vh,20px)}
+.splash-kicker{margin:0 0 4px;font-family:"Nunito",sans-serif;font-size:clamp(10px,1.7vh,14px);font-weight:900;letter-spacing:2.4px;color:#9a7b35}
+.tribute-splash .splash-heading h1{margin:0;font-size:clamp(16px,2.5vh,24px);line-height:1.4;color:#41674a}
+.splash-people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1.8vw,16px);margin:clamp(10px,2vh,20px) 0}
+.tribute-card{min-width:0;margin:0}
+.tribute-photo{height:clamp(112px,25vh,230px);padding:5px;border:1px solid #d8c98b;border-radius:14px;background:#fffdf4;box-shadow:inset 0 0 0 2px #f5efd4}
+.tribute-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:9px;background:#edf7e8}
+.tribute-card h2{margin:6px 0 0;font-size:clamp(10px,1.8vh,15px);line-height:1.35;color:#2e5037}
+.tribute-message{margin:clamp(10px,2vh,18px) 0;padding:clamp(9px,1.7vh,16px);border:1px solid #d8d4b4;border-radius:8px;background:rgba(255,255,255,.48);line-height:1.5}
+.tribute-message p{margin:0}
+.tribute-telugu{font-size:clamp(11px,1.9vh,16px);font-weight:700;color:#49664c}
+.tribute-english{margin-top:5px!important;font-family:"Nunito",sans-serif;font-size:clamp(10px,1.6vh,13px);color:#70796e}
+.splash-school{margin:clamp(12px,2.5vh,24px) 0 8px}
+.splash-initials{margin:0;font-family:"Nunito",sans-serif;font-weight:900;letter-spacing:2.5px;font-size:clamp(12px,2.1vh,18px);color:#9a7b35}
+.splash-initials span{padding:0 5px;color:#c3b16b}
+.tribute-splash .splash-school h2{margin:2px 0;font-family:"Nunito",sans-serif;font-size:clamp(21px,4vh,36px);letter-spacing:1px;color:#245339}
+.splash-mana{margin:0;font-size:clamp(15px,2.6vh,23px);font-weight:800;color:#356a45}
+.tribute-splash .splash-school h3{margin:4px 0;font-size:clamp(15px,2.5vh,22px);color:#284d35}
+.splash-location{margin:2px 0;font-family:"Nunito",sans-serif;font-weight:800;font-size:clamp(10px,1.8vh,15px);color:#788275}
+.splash-motto{margin:7px 0 0;font-size:clamp(12px,2.1vh,18px);font-weight:800;color:#9a7b35}
+.splash-motto-en{margin:2px 0;font-size:clamp(11px,1.8vh,15px);font-weight:700;color:#7b775d}
+.splash-credit{margin:clamp(8px,1.6vh,16px) 0 5px;font-family:"Nunito",sans-serif;font-size:clamp(9px,1.4vh,12px);font-weight:800;letter-spacing:1px;color:#899386}
+.tribute-splash .splash-start{min-height:38px;padding:8px 24px}
+.welcome-screen.premium-welcome{max-width:880px;width:100%;margin:0 auto;padding:0 0 2px}
+.premium-welcome .welcome-intro{padding:clamp(4px,1.2vh,12px) 0 clamp(8px,1.6vh,16px);text-align:center}
+.welcome-tribute-names{margin:0 0 5px;font-family:"Nunito",sans-serif;font-size:clamp(10px,1.7vh,14px);font-weight:900;letter-spacing:1.4px;color:#9a7b35}
+.premium-welcome .welcome-intro h1{margin:0;font-size:clamp(21px,3.4vh,30px);line-height:1.35;color:#285339}
+.welcome-school-name{margin:3px 0 0;font-size:clamp(13px,2.1vh,18px);font-weight:800;color:#315a3c}
+.welcome-location{margin:1px 0 0;font-size:clamp(10px,1.6vh,13px);color:#7a877b}
+.welcome-tagline{margin:clamp(5px,1vh,10px) 0 0;font-size:clamp(11px,1.8vh,15px);font-weight:800;color:#3e8053}
+.welcome-section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,18px);margin:clamp(6px,1.2vh,12px) auto 0;max-width:760px}
+.welcome-section-card{position:relative;display:flex;align-items:flex-end;min-height:clamp(150px,30vh,280px);overflow:hidden;padding:clamp(12px,2vw,22px);border:1px solid #cdd9c9;border-radius:22px;background:#e9f2e4 var(--role-photo) center 30%/cover no-repeat;box-shadow:0 8px 22px rgba(45,78,46,.09);color:#fff;text-align:left}
+.welcome-section-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,36,22,.02) 20%,rgba(17,36,22,.18) 48%,rgba(17,36,22,.78) 100%)}
+.welcome-section-card b,.welcome-section-card small,.welcome-section-card .choice-arrow{position:relative;z-index:1}
+.welcome-section-card b{font-size:clamp(16px,2.6vh,23px);line-height:1.25;text-shadow:0 2px 9px rgba(0,0,0,.35)}
+.welcome-section-card small{display:block;margin-top:4px;font-size:clamp(10px,1.6vh,13px);line-height:1.35;color:#f2f6ed}
+.welcome-section-card .choice-arrow{position:absolute;right:15px;top:13px;font-size:21px}
+.social-ribbon{width:min(760px,calc(100% - 24px));margin:clamp(8px,1.5vh,14px) auto 0;padding:9px 12px 8px;border:1px solid #d7dfad;border-radius:19px;background:linear-gradient(120deg,#f7fbf4,#edf5e9);text-align:center}
+.social-ribbon-title{margin:0 0 6px;font-size:10px;font-weight:900;letter-spacing:1.2px;color:#3b6242}
+.social-ribbon-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.social-ribbon-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;padding:2px;border:0;background:transparent;color:#334c37;text-decoration:none}
+.social-ribbon-icon{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;font-family:"Nunito",sans-serif;font-size:19px;font-weight:900;color:#477c4c;background:#fff;border:1px solid #e0eadd}
+.social-ribbon-item[data-social="whatsapp"] .social-ribbon-icon{color:#20b76b}
+.social-ribbon-item[data-social="youtube"] .social-ribbon-icon{color:#e52d45}
+.social-ribbon-item[data-social="instagram"] .social-ribbon-icon{color:#c74b7a}
+.social-ribbon-item[data-social="facebook"] .social-ribbon-icon{color:#2369c9}
+.social-ribbon-label{font-size:clamp(8px,1.4vh,10px);font-weight:700;line-height:1.2;white-space:nowrap}
+.section-screen .role-grid{max-width:650px;margin:0 auto}
+.section-screen .role-card{position:relative;display:flex;align-items:flex-end;min-height:clamp(150px,27vh,240px);overflow:hidden;padding:16px;border:1px solid #cdd9c9;border-radius:20px;background:#eaf2e7 var(--role-photo) center 25%/cover no-repeat;color:white;text-align:left}
+.section-screen .role-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,18,.02) 22%,rgba(15,31,18,.7) 100%)}
+.section-screen .role-card b{position:relative;z-index:1;font-size:clamp(14px,2.2vh,18px);text-shadow:0 2px 8px #0006}
+.section-screen .role-card .card-arrow{position:absolute;z-index:1;top:12px;right:14px;color:white}
+.section-screen .role-card .role-card-shade{display:none}
+@media(max-height:740px){
+ .tribute-splash{padding:10px 12px}
+ .splash-heading{margin-bottom:7px}
+ .splash-people{margin:7px 0}
+ .tribute-photo{height:clamp(90px,20vh,160px)}
+ .tribute-message{margin:7px 0;padding:7px}
+ .splash-school{margin:7px 0 4px}
+ .splash-credit{margin:5px 0 2px}
+ .tribute-splash .splash-start{min-height:34px;padding:6px 20px}
+ .premium-welcome .welcome-intro{padding:2px 0 6px}
+ .welcome-section-card{min-height:clamp(120px,24vh,190px)}
+ .social-ribbon{margin-top:6px;padding:6px 9px}
+ .social-ribbon-icon{width:27px;height:27px}
+}
+@media(max-width:420px){
+ .tribute-card h2{font-size:clamp(9px,2.5vw,12px)}
+ .welcome-section-grid{gap:9px}
+ .welcome-section-card{border-radius:18px;padding:12px}
+ .social-ribbon{width:calc(100% - 18px)}
+ .social-ribbon-icon{width:27px;height:27px}
+}
+@media(max-height:650px){
+ .app-shell[data-route="splash"] .main{padding-top:4px;padding-bottom:4px}
+ .tribute-photo{height:clamp(78px,17vh,125px)}
+ .tribute-message .tribute-english{display:none}
+ .splash-credit{display:none}
+ .app-shell[data-route="welcome"] .main{padding-top:5px;padding-bottom:5px}
+ .welcome-section-card{min-height:clamp(105px,20vh,150px)}
+ .social-ribbon{margin-top:4px;padding:4px 8px}
+}
