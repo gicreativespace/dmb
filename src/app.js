@@ -5,6 +5,8 @@ import { roles, roleFunctions } from "./core/roles.js";
 import { t, getLanguage, setLanguage } from "./core/i18n.js";
 import { setSession, clearSession } from "./core/session.js";
 import { splashView } from "./components/splash.js";
+import { welcomeView } from "./components/welcome.js";
+import { socialRibbonView } from "./components/social-ribbon.js";
 import { learningView } from "./components/learning.js";
 import { footerView } from "./components/footer.js";
 import { modalView } from "./components/modal.js";
@@ -27,8 +29,8 @@ function roleGroup(group,title){
 }
 function body(){
  if(route==="splash") return splashView();
- if(route==="welcome") return `<section class="welcome-screen role-selection"><div class="welcome-intro"><p class="eyebrow">DIGITAL MANA BADI</p><h1>${t("welcome")}</h1><p>${t("selectRole")}</p></div>${roleGroup("operations","schoolOperations")}${roleGroup("community","schoolCommunity")}</section>`;
- if(route==="section") return `<section class="welcome-screen role-selection"><button class="text-button" data-action="back">← ${t("back")}</button><div class="welcome-intro"><h1>${t(activeSection==="operations"?"schoolOperations":"schoolCommunity")}</h1><p>${t("selectRole")}</p></div><div class="role-grid">${roles.filter(r=>r.group===activeSection).map(roleCard).join("")}</div></section>`;
+ if(route==="welcome") return welcomeView();
+ if(route==="section") return `<section class="welcome-screen role-selection section-screen"><button class="text-button section-back" data-action="back">← ${t("back")}</button><div class="welcome-intro"><h1>${t(activeSection==="operations"?"schoolOperations":"schoolCommunity")}</h1><p>${t("selectRole")}</p></div><div class="role-grid">${roles.filter(r=>r.group===activeSection).map(roleCard).join("")}</div></section>`;
  if(route==="login") return loginView(selectedRole);
  if(route==="dashboard") return dashboardView(selectedRole);
  if(route==="feature") return featureView(selectedRole?.id,activeFeature.id,activeFeature.name);
@@ -36,11 +38,11 @@ function body(){
  if(route==="learning") return `<section class="page-card"><button class="text-button" data-action="back">← ${t("back")}</button><h1>${t("learning")}</h1><p>${t("learningComingSoon")}</p></section>`;
  return `<section class="page-card"><h1>${t("pageNotFound")}</h1><button class="primary" data-action="home">${t("home")}</button></section>`;
 }
-function roleCard(r){return `<button class="role-card" data-role="${r.id}"><span class="role-icon">${r.icon}</span><b>${t(r.key)}</b><span class="card-arrow">↗</span></button>`;}
+function roleCard(r){return `<button class="role-card" data-role="${r.id}" style="--role-photo:url(&quot;${r.image}&quot;)" aria-label="${t(r.key)}"><span class="role-card-shade"></span><b>${t(r.key)}</b><span class="card-arrow">↗</span></button>`;}
 function render(){
  document.documentElement.lang=getLanguage();
  const showLearning=["dashboard","feature","learning"].includes(route);
- app.innerHTML=`<div class="app-shell" data-route="${route}">${header()}<main class="main">${body()}</main>${showLearning?learningView(learningOpen):""}${footerView()}</div>${modal?modalMarkup():""}`;
+ app.innerHTML=`<div class="app-shell" data-route="${route}">${header()}<main class="main">${body()}</main>${showLearning?learningView(learningOpen):""}${route==="welcome"?socialRibbonView():""}${footerView()}</div>${modal?modalMarkup():""}`;
 }
 function modalMarkup(){
  const popup=`<div class="gi-contact-popup">
