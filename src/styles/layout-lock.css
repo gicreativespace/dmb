@@ -246,3 +246,70 @@ body:has(.app-shell[data-route="login"]){height:100dvh;overflow:hidden}
 @media(max-height:740px){.app-shell[data-route="splash"] .tribute-splash{padding:7px 10px}.app-shell[data-route="splash"] .splash-heading{margin-bottom:5px}.app-shell[data-route="splash"] .splash-people{margin:6px 0}.app-shell[data-route="splash"] .tribute-photo{height:clamp(105px,20vh,180px)}.app-shell[data-route="splash"] .tribute-message{margin:6px 0;padding:7px}.app-shell[data-route="splash"] .splash-school{margin:6px 0 3px}.app-shell[data-route="splash"] .splash-credit{margin-top:5px}}
 @media(max-height:650px){.app-shell[data-route="splash"] .tribute-photo{height:clamp(82px,17vh,125px)}.app-shell[data-route="splash"] .tribute-english{display:none}.app-shell[data-route="splash"] .splash-credit{display:none}.app-shell[data-route="splash"] .splash-school h2{font-size:clamp(20px,4vh,30px)}.app-shell[data-route="splash"] .splash-motto{margin-top:4px}}
 @media(max-width:380px){.app-shell[data-route="splash"] .tribute-card h2{font-size:clamp(9px,2.6vw,12px)}.app-shell[data-route="splash"] .tribute-photo{padding:4px;border-radius:11px}.app-shell[data-route="splash"] .splash-heading h1{font-size:clamp(15px,4.2vw,18px)}}
+
+
+/* Reference-matched image sizing: preserve the complete original artwork. */
+.app-shell[data-route="splash"] .main{min-height:0;overflow:hidden}
+.app-shell[data-route="splash"] .splash.tribute-splash{
+ width:min(720px,100%);max-height:100%;min-height:0;overflow-x:hidden;overflow-y:auto;
+ display:flex;flex-direction:column;justify-content:flex-start;box-sizing:border-box;
+}
+.app-shell[data-route="splash"] .splash-people{align-items:stretch}
+.app-shell[data-route="splash"] .tribute-photo{
+ height:clamp(118px,22vh,220px);min-height:0;display:flex;align-items:center;justify-content:center;
+ overflow:hidden;background:#fffdf4;
+}
+.app-shell[data-route="splash"] .tribute-photo img{
+ width:100%;height:100%;max-width:100%;max-height:100%;
+ object-fit:contain!important;object-position:center!important;border-radius:8px;
+}
+
+/* Home role photos are real image elements so their full image remains visible. */
+.app-shell[data-route="welcome"] .welcome-role-card{
+ background:#f3f7ef!important;isolation:isolate;
+}
+.app-shell[data-route="welcome"] .welcome-role-image{
+ position:absolute;inset:0;width:100%;height:100%;display:block;
+ object-fit:contain!important;object-position:center!important;
+ padding:8px 8px 36px;box-sizing:border-box;background:#f3f7ef;
+}
+.app-shell[data-route="welcome"] .welcome-role-shade{
+ background:linear-gradient(180deg,rgba(18,42,25,0) 45%,rgba(18,42,25,.12) 62%,rgba(18,42,25,.84) 100%)!important;
+}
+.app-shell[data-route="welcome"] .welcome-role-card b,
+.app-shell[data-route="welcome"] .welcome-role-arrow{z-index:2}
+
+/* Login: include the selected role's picture and let the form adapt to viewport height. */
+.app-shell[data-route="login"] .main{
+ min-height:0;flex:1 1 auto;overflow-x:hidden;overflow-y:auto;
+ align-items:center;justify-content:flex-start;
+}
+.app-shell[data-route="login"] .page-card.narrow.login-page-card{
+ width:min(510px,100%);max-height:none;min-height:0;overflow:visible;
+ margin:clamp(6px,1.5vh,16px) auto;padding:clamp(12px,2.2vh,22px) clamp(16px,4vw,24px);
+}
+.login-role-image-frame{
+ width:100%;height:clamp(100px,17vh,150px);margin:8px auto 10px;
+ display:flex;align-items:center;justify-content:center;overflow:hidden;
+ border:1px solid #e2ecdf;border-radius:15px;background:linear-gradient(145deg,#fbfdf9,#eef5e9);
+}
+.login-role-image{
+ display:block;width:100%;height:100%;max-width:100%;max-height:100%;
+ object-fit:contain!important;object-position:center!important;padding:7px;box-sizing:border-box;
+}
+.app-shell[data-route="login"] .login-page-card h1{margin:4px 0 10px}
+@media(max-width:700px){
+ .app-shell[data-route="splash"] .tribute-photo{height:clamp(105px,19vh,155px);padding:4px}
+ .app-shell[data-route="welcome"] .welcome-role-card{height:clamp(96px,15.5vh,138px)}
+ .app-shell[data-route="welcome"] .welcome-role-image{padding:6px 6px 32px}
+ .app-shell[data-route="login"] .page-card.narrow.login-page-card{margin:4px auto;padding:10px 15px}
+ .login-role-image-frame{height:clamp(82px,13vh,112px);margin:5px auto 7px;border-radius:11px}
+ .login-role-image{padding:5px}
+}
+@media(max-height:620px){
+ .app-shell[data-route="splash"] .tribute-photo{height:clamp(92px,17vh,130px)}
+ .app-shell[data-route="welcome"] .welcome-role-card{height:clamp(84px,14vh,112px)}
+ .login-role-image-frame{height:clamp(70px,12vh,88px);margin:3px auto 5px}
+ .app-shell[data-route="login"] .page-card.narrow.login-page-card{padding:8px 14px}
+ .app-shell[data-route="login"] .page-card form label{margin:6px 0}
+}
