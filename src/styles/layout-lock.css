@@ -46,3 +46,14 @@
 .popup-whatsapp span{display:flex;flex-direction:column;gap:2px;text-align:left}
 .popup-whatsapp small{font-size:12px;font-weight:600;color:#477c4c}
 .whatsapp-arrow{margin-left:auto;font-size:20px}
+
+/* Refined footer and preserve the existing compact contact modal */
+.app-footer{padding:3px 8px!important;margin:0!important;min-height:0!important;border-top:1px solid #e7eee4;box-shadow:none;background:rgba(255,255,255,.94)}
+.app-footer .footer-content{gap:0!important;min-height:0}
+.footer-contact-trigger{display:inline-block;padding:5px 6px!important;font-size:10px!important;line-height:1.35;color:#8b9689!important;font-weight:500!important;letter-spacing:.1px}
+.footer-contact-trigger:hover{color:#557a53!important}
+.popup-whatsapp{display:inline-flex!important;align-items:center!important;gap:8px!important;width:auto!important;padding:7px 11px!important;border-radius:12px!important;background:#edf6e9!important;border:1px solid #dcebd8!important;color:#477c4c!important;font-size:14px!important;text-decoration:none!important;font-weight:700!important}
+.whatsapp-logo{width:22px!important;height:22px!important;flex:0 0 22px!important}
+.popup-whatsapp span{display:inline!important;text-align:left!important}
+.popup-whatsapp small{display:none!important}
+.whatsapp-arrow{margin-left:2px!important;font-size:15px!important}
