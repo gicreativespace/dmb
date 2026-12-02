@@ -166,3 +166,13 @@ button:focus-visible,input:focus-visible{outline:3px solid #a7d5a1;outline-offse
 .role-selection .role-group h2{font-size:18px;color:#416b45;margin:0 0 14px;padding-left:3px}
 .role-selection .role-grid{max-width:100%;margin:0}
 .switch-role-button{margin-top:14px}
+
+/* Centered footer with contact options */
+.app-footer{display:block;text-align:center;padding:24px 16px 28px}
+.footer-content{display:flex;flex-direction:column;align-items:center;gap:12px}
+.footer-brand{justify-content:center;text-align:center;padding:0}
+.footer-brand b{font-size:14px;color:#456e48}
+.footer-links{display:flex;align-items:center;justify-content:center;gap:10px}
+.footer-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid #dcebd8;background:#fff;color:#477c4c;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;text-decoration:none}
+.footer-copy{font-size:11px;color:#899789;margin:0}
+@media(max-width:700px){.app-footer{padding:22px 12px}.footer-brand b{font-size:13px}}
