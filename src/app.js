@@ -36,11 +36,11 @@ function body(){
 }
 function roleCard(r){return `<button class="role-card" data-role="${r.id}"><span class="role-icon">${r.icon}</span><b>${t(r.key)}</b><span class="card-arrow">↗</span></button>`;}
 function render(){
- app.innerHTML=`${route!=="splash"?header():""}<main class="main">${body()}</main>${route!=="splash"?footerView():""}${modal?modalMarkup():""}`;
+ app.innerHTML=`${route!=="splash"?header():""}<main class="main">${body()}</main>${route!=="splash"?learningView()+footerView():""}${modal?modalMarkup():""}`;
 }
 function modalMarkup(){
  if(modal==="gi")return modalView("Godavari Creative Space",`<div class="gi-popup-mark">GI</div><p>Learn · Inspire · Motive</p><p>GI Education — విద్య, స్ఫూర్తి, జ్ఞానం.</p>`);
- if(modal==="feature")return modalView(t("newRecord"),`<p>${t("featureSetupNote")}</p>`);
+ if(modal==="contact")return modalView("Contact Us",`<p>Godavari Creative Space</p><p>WhatsApp: <a href="https://wa.me/918985361991" target="_blank" rel="noopener">8985361991</a></p>`);\n if(modal==="feature")return modalView(t("newRecord"),`<p>${t("featureSetupNote")}</p>`);
  return "";
 }
 function go(r){route=r;render();window.scrollTo({top:0,behavior:"smooth"});}
@@ -58,7 +58,7 @@ app.addEventListener("click",e=>{
  else if(action==="back"){if(route==="feature")go("dashboard");else if(route==="dashboard")go("login");else if(route==="login")go("welcome");else go("welcome");}
  else if(action==="switch-role"){localStorage.removeItem(ROLE_KEY);selectedRole=null;activeFeature=null;go("welcome");}
  else if(action==="language"){setLanguage(getLanguage()==="te"?"en":"te");render();}
- else if(action==="gi-popup"){modal="gi";render();}
+ else if(action==="gi-popup"){modal="gi";render();}\n else if(action==="contact"){modal="contact";render();}
  else if(action==="close-modal"){modal="";render();}
  else if(action==="demo-login"){setSession({role:selectedRole.id,preview:true});go("dashboard");}
  else if(action==="logout"){clearSession();selectedRole=roleById(localStorage.getItem(ROLE_KEY));go(selectedRole?"login":"welcome");}
