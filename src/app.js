@@ -21,6 +21,7 @@ const roleById=id=>roles.find(r=>r.id===id);
 const savedRole=roleById(localStorage.getItem(ROLE_KEY));
 let route=savedRole?"login":"splash", selectedRole=savedRole, activeFeature=null, activeSection="operations", modal="";
 let learningOpen=false;
+let splashTimer=null;
 let adminHold=null;
 function header(){return `<header class="topbar"><button class="brand" data-action="home"><img src="${schoolConfig.logo}" alt=""><span><b>BVR · CVPMR · DNR</b><small>${schoolConfig.appName}</small></span></button><button class="language-switch" data-action="language">${getLanguage()==="te"?"EN":"తెలుగు"}</button></header>`;}
 function roleGroup(group,title){
@@ -57,7 +58,7 @@ function modalMarkup(){
  if(modal==="feature")return modalView(t("newRecord"),`<p>${t("featureSetupNote")}</p>`);
  return "";
 }
-function go(r){route=r;render();window.scrollTo({top:0,behavior:"smooth"});}
+function go(r){if(splashTimer){clearTimeout(splashTimer);splashTimer=null;}route=r;render();window.scrollTo({top:0,behavior:"smooth"});}
 function openFeature(id){
  const roleList=roleFunctions[selectedRole?.id]||[];
  const item=roleList.find(x=>x[0]===id);
@@ -98,3 +99,4 @@ window.addEventListener("languagechange",render);
 if("serviceWorker" in navigator && import.meta.env.PROD) navigator.serviceWorker.register("./service-worker.js").catch(()=>{});
 document.title=schoolConfig.appName;
 render();
+if(route==="splash") splashTimer=setTimeout(()=>{if(route==="splash")go("welcome");},2000);
