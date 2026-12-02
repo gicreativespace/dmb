@@ -13,8 +13,11 @@ export const schoolConfig = {
     schoolPhoto: "",
     tributeTitle: "మన పాఠశాల అభివృద్ధికి సహకరించినవారు",
     contributors: [
-      // { name: "దాత పేరు", role: "దాత / స్పాన్సర్", photo: "./assets/school/splash/donor.png" }
+      { name: "Sri B. V. Raju", photo: "./assets/school/splash/b-v-raju.webp" },
+      { name: "Sri C. V. P. Murthy Raju", photo: "./assets/school/splash/c-v-p-murthy-raju.webp" },
+      { name: "Sri D. N. Raju", photo: "./assets/school/splash/d-n-raju.webp" }
     ]
   },
+  socialLinks: { website: "", whatsapp: "", youtube: "", instagram: "", facebook: "" },
   languageDefault: "te"
 };
