@@ -1,4 +1,5 @@
 import "./styles/main.css";
+import "./styles/layout-lock.css";
 import { schoolConfig } from "./config/school-config.js";
 import { roles, roleFunctions } from "./core/roles.js";
 import { t, getLanguage, setLanguage } from "./core/i18n.js";
