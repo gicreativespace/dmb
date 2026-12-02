@@ -145,3 +145,16 @@ body:has(.app-shell[data-route="login"]){height:100dvh;overflow:hidden}
 .footer-tagline{font-size:clamp(10px,2.7vw,12px);font-weight:700;letter-spacing:.1px;color:#5e8059;white-space:normal;text-align:center}
 .footer-copyright{font-size:9px;font-weight:500;letter-spacing:.1px;color:#9aa698;text-align:center}
 @media(max-width:360px){.footer-tagline{font-size:10px}.footer-copyright{font-size:8px}}
+
+/* Fit premium photo welcome + social ribbon above compact footer */
+.app-shell[data-route="welcome"] .main{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}
+.app-shell[data-route="welcome"] .premium-welcome{flex:0 1 auto;max-height:calc(100% - 72px);overflow:hidden}
+.app-shell[data-route="welcome"] .social-ribbon{flex:0 0 auto}
+.app-shell[data-route="splash"] .main{align-items:center}
+.app-shell[data-route="splash"] .tribute-splash{max-height:100%;overflow:hidden}
+.app-shell[data-route="splash"] .splash-start{margin-top:2px}
+.app-shell[data-route="welcome"] .app-footer{position:relative;bottom:auto}
+.app-shell[data-route="welcome"] .footer-tagline{display:none}
+.app-shell[data-route="welcome"] .footer-copyright{font-size:9px;letter-spacing:.35px}
+@media(max-height:740px){.app-shell[data-route="welcome"] .premium-welcome{max-height:calc(100% - 62px)}}
+@media(max-height:650px){.app-shell[data-route="welcome"] .premium-welcome{max-height:calc(100% - 56px)}}
