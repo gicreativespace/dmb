@@ -17,6 +17,7 @@ const ROLE_KEY="mana-badi-selected-role";
 const roleById=id=>roles.find(r=>r.id===id);
 const savedRole=roleById(localStorage.getItem(ROLE_KEY));
 let route=savedRole?"login":"splash", selectedRole=savedRole, activeFeature=null, activeSection="operations", modal="";
+let learningOpen=false;
 let adminHold=null;
 function header(){return `<header class="topbar"><button class="brand" data-action="home"><img src="${schoolConfig.logo}" alt=""><span><b>${schoolConfig.appName}</b><small>${schoolConfig.schoolName}</small></span></button><button class="language-switch" data-action="language">${getLanguage()==="te"?"EN":"తెలుగు"}</button></header>`;}
 function roleGroup(group,title){
@@ -31,16 +32,17 @@ function body(){
  if(route==="dashboard") return dashboardView(selectedRole);
  if(route==="feature") return featureView(selectedRole?.id,activeFeature.id,activeFeature.name);
  if(route==="admin") return adminView();
- if(route==="learning") return `<section class="page-card"><button class="text-button" data-action="back">← ${t("back")}</button><h1>${t("learning")}</h1><p>${t("learningComingSoon")}</p>${learningView()}</section>`;
+ if(route==="learning") return `<section class="page-card"><button class="text-button" data-action="back">← ${t("back")}</button><h1>${t("learning")}</h1><p>${t("learningComingSoon")}</p></section>`;
  return `<section class="page-card"><h1>${t("pageNotFound")}</h1><button class="primary" data-action="home">${t("home")}</button></section>`;
 }
 function roleCard(r){return `<button class="role-card" data-role="${r.id}"><span class="role-icon">${r.icon}</span><b>${t(r.key)}</b><span class="card-arrow">↗</span></button>`;}
 function render(){
- app.innerHTML=`${route!=="splash"?header():""}<main class="main">${body()}</main>${route!=="splash"?learningView()+footerView():""}${modal?modalMarkup():""}`;
+ document.documentElement.lang=getLanguage();
+ app.innerHTML=`<div class="app-shell">${header()}<main class="main">${body()}</main>${learningView(learningOpen)}${footerView()}</div>${modal?modalMarkup():""}`;
 }
 function modalMarkup(){
  if(modal==="gi")return modalView("Godavari Creative Space",`<div class="gi-popup-mark">GI</div><p>Learn · Inspire · Motive</p><p>GI Education — విద్య, స్ఫూర్తి, జ్ఞానం.</p>`);
- if(modal==="contact")return modalView("Contact Us",`<p>Godavari Creative Space</p><p>WhatsApp: <a href="https://wa.me/918985361991" target="_blank" rel="noopener">8985361991</a></p>`);
+ if(modal==="contact")return modalView("Contact Us",`<p>Godavari Creative Space</p><p>WhatsApp ద్వారా సంప్రదించండి:</p><p><a class="popup-whatsapp" href="https://wa.me/918985361991" target="_blank" rel="noopener">WhatsApp · 8985361991</a></p>`);
  if(modal==="feature")return modalView(t("newRecord"),`<p>${t("featureSetupNote")}</p>`);
  return "";
 }
@@ -62,6 +64,7 @@ app.addEventListener("click",e=>{
  else if(action==="gi-popup"){modal="gi";render();}
  else if(action==="contact"){modal="contact";render();}
  else if(action==="close-modal"){modal="";render();}
+ else if(action==="learning-toggle"){learningOpen=!learningOpen;render();}
  else if(action==="demo-login"){setSession({role:selectedRole.id,preview:true});go("dashboard");}
  else if(action==="logout"){clearSession();selectedRole=roleById(localStorage.getItem(ROLE_KEY));go(selectedRole?"login":"welcome");}
  else if(action==="feature-create"){modal="feature";render();}
@@ -81,7 +84,6 @@ app.addEventListener("pointerdown",e=>{
 app.addEventListener("pointerup",()=>clearTimeout(adminHold));
 app.addEventListener("pointerleave",()=>clearTimeout(adminHold));
 window.addEventListener("languagechange",render);
-document.documentElement.lang=getLanguage();
 if("serviceWorker" in navigator && import.meta.env.PROD) navigator.serviceWorker.register("./service-worker.js").catch(()=>{});
 document.title=schoolConfig.appName;
 render();
