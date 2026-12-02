@@ -19,7 +19,7 @@ const messages = {
   firebaseAdminNeeded:"ఈ చర్యకు Firebase నిర్వాహక అనుమతి అవసరం.",
   firestoreActivationNeeded:"సేవా అనుమతులను డేటాబేస్‌తో అనుసంధానించాలి.",
   firebaseLoginNotReady:"నిజమైన ప్రవేశ సదుపాయం ఇంకా అనుసంధానించలేదు. ముందస్తు వీక్షణను ఉపయోగించండి.",
-  splashStart:"ప్రారంభించండి", socialConnect:"మాతో అనుసంధానమవండి"
+  splashStart:"ప్రారంభించండి", socialConnect:"మాతో అనుసంధానమవండి", inspiredByGodavari:"గోదావరి స్ఫూర్తితో"
  },
  en: {
   schoolOperations:"School Operations", schoolCommunity:"School Community",
@@ -41,7 +41,7 @@ const messages = {
   firebaseAdminNeeded:"Firebase administrator permission is required for this action.",
   firestoreActivationNeeded:"Service permissions must be connected to the database.",
   firebaseLoginNotReady:"Real sign-in is not connected yet. Please use the preview dashboard.",
-  splashStart:"Get Started", socialConnect:"CONNECT WITH US"
+  splashStart:"Get Started", socialConnect:"CONNECT WITH US", inspiredByGodavari:"Inspired by Godavari."
  }
 };
 let current=localStorage.getItem("mana-badi-language")||"te";
