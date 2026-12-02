@@ -1,2 +1,2 @@
 import { t } from "../core/i18n.js";
-export function footerView(){return `<footer class="app-footer"><div class="footer-content"><button class="footer-brand" data-action="gi-popup"><span><b>Godavari Creative Space</b><small>${t("footer")}</small></span></button><div class="footer-links"><button class="footer-link" data-action="contact">Contact Us</button></div><p class="footer-copy">© Godavari Creative Space</p></div></footer>`;}
+export function footerView(){return `<footer class="app-footer"><div class="footer-content"><button class="footer-copy footer-contact-trigger" data-action="contact" aria-label="Open contact details">© Godavari Creative Space</button></div></footer>`;}
