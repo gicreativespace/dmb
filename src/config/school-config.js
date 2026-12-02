@@ -1,12 +1,12 @@
 // Update this file for each independent school app. Do not hardcode school details elsewhere.
 export const schoolConfig = {
   appName: "Digital Mana Badi",
-  schoolName: "మీ పాఠశాల పేరు",
+  schoolName: "MPMP(M)PS School Dagguluru",
   schoolCode: "SCHOOL001",
   tagline: "మన బడి · మన బాధ్యత… మన భవిష్యత్తు!",
   address: "పాఠశాల చిరునామా",
   phone: "",
-  logo: "/assets/icons/app-icon.svg",
+  logo: "./assets/icons/app-icon.svg",
   splash: {
     title: "మన పాఠశాల",
     message: "మన బడి · మన బాధ్యత… మన భవిష్యత్తు!",
