@@ -58,7 +58,8 @@ app.addEventListener("click",e=>{
  else if(action==="feature-create"){modal="feature";render();}
  else if(action==="save-school-settings"){alert("Preview: Firebase Admin permission and save operation must be connected.");}
  else if(action==="save-activation"){alert("Preview: Activation must be saved and enforced in Firestore Rules.");}
- else if(b.dataset.section){activeSection=b.dataset.section;go("section");}\n else if(b.dataset.role){selectedRole=roleById(b.dataset.role);go("login");}
+ else if(b.dataset.section){activeSection=b.dataset.section;go("section");}
+ else if(b.dataset.role){selectedRole=roleById(b.dataset.role);go("login");}
  else if(b.dataset.feature){openFeature(b.dataset.feature);}
  else if(b.dataset.learning){go("learning");}
 });
